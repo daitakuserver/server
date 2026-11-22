@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0d">
-<title>SMP | 命を奪い合うサーバー</title>
+<title>SMP | SMP server</title>
 <link rel="icon" type="image/png" href="favicon.png">
 <style>
 :root {
@@ -107,8 +107,8 @@ footer strong { color: #e5dfe2; letter-spacing: .18em; }
 <section class="hero" id="top">
   <div>
     <div class="eyebrow">YOUR STORY STARTS HERE</div>
-    <h1 aria-label="命を奪い合うサーバー"><span class="title-line" id="title-line-one"></span><span class="title-line" id="title-line-two"></span></h1>
-    <p class="hero-sub">生き残るか、奪うか。自分だけの物語を始めよう。</p>
+    <h1 aria-label="SMP server"><span class="title-line" id="title-line-one"></span><span class="title-line" id="title-line-two"></span></h1>
+    <p class="hero-sub">自分だけの物語を始めよう。</p>
     <div class="smp-tag"><span></span> SURVIVAL MULTIPLAYER</div>
   </div>
   <div class="scroll-cue">SCROLL TO EXPLORE</div>
@@ -141,14 +141,14 @@ footer strong { color: #e5dfe2; letter-spacing: .18em; }
   </div>
 </section>
 </main>
-<footer><strong>SMP</strong><span>命を奪い合うサーバー · SURVIVE YOUR WAY</span><span>© SMP</span></footer>
+<footer><strong>SMP</strong><span>SMP server · SURVIVE YOUR WAY</span><span>© SMP</span></footer>
 </div>
 <script>
 (function () {
   const lineOne = document.getElementById('title-line-one');
   const lineTwo = document.getElementById('title-line-two');
-  const first = Array.from('命を奪い合う');
-  const second = Array.from('サーバー');
+  const first = Array.from('SMP');
+  const second = Array.from('server');
   let index = 0;
   function addChars(target, chars, redChars) {
     chars.forEach((character) => {
@@ -159,7 +159,7 @@ footer strong { color: #e5dfe2; letter-spacing: .18em; }
       target.appendChild(span);
     });
   }
-  addChars(lineOne, first, ['命', '奪', 'い', '合', 'う']);
+  addChars(lineOne, first, ['S', 'M', 'P']);
   addChars(lineTwo, second, []);
   document.querySelectorAll('[data-copy]').forEach((button) => {
     button.addEventListener('click', async () => {
